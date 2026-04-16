@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_themes">tema</string>
+    <string name="label_format">format</string>
+    <string name="label_alarm">alarm</string>
+    <string name="set_alarm">atur alarm</string>
+    <string name="alarm_off">matikan alarm</string>
+    <string name="snooze">tunda</string>
+    <string name="dismiss">matikan</string>
+    <string name="toast_alarm_set">alarm diatur %s</string>
+    <string name="toast_alarm_cleared">alarm dimatikan</string>
+    <string name="theme_magenta">magenta · cyan</string>
+    <string name="theme_matrix">matrix</string>
+    <string name="theme_warning">peringatan</string>
+    <string name="theme_synthwave">synthwave</string>
+    <string name="cd_theme_chip">chip tema</string>
+</resources>

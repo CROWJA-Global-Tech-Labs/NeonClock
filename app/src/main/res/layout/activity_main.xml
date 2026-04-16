@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_gradient"
+    android:keepScreenOn="true">
+
+    <!-- Vaporwave perspective grid -->
+    <com.crowja.neonclock.NeonGridView
+        android:id="@+id/grid"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- AM/PM indicator (12h mode only) -->
+    <TextView
+        android:id="@+id/ampm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.3"
+        android:textColor="@color/neon_yellow_green"
+        android:visibility="gone"
+        android:layout_marginBottom="4dp"
+        app:layout_constraintStart_toStartOf="@id/clock_hours"
+        app:layout_constraintBottom_toTopOf="@id/clock_hours"
+        tools:text="AM"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <!-- HOURS -->
+    <TextView
+        android:id="@+id/clock_hours"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="180sp"
+        android:textColor="@color/neon_magenta"
+        android:includeFontPadding="false"
+        android:letterSpacing="0.05"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/clock_colon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.42"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        tools:text="23"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <!-- COLON -->
+    <TextView
+        android:id="@+id/clock_colon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="160sp"
+        android:textColor="@color/neon_cyan"
+        android:includeFontPadding="false"
+        android:text=":"
+        android:paddingHorizontal="6dp"
+        app:layout_constraintEnd_toStartOf="@id/clock_minutes"
+        app:layout_constraintTop_toTopOf="@id/clock_hours"
+        app:layout_constraintBottom_toBottomOf="@id/clock_hours" />
+
+    <!-- MINUTES -->
+    <TextView
+        android:id="@+id/clock_minutes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="180sp"
+        android:textColor="@color/neon_magenta"
+        android:includeFontPadding="false"
+        android:letterSpacing="0.05"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/clock_colon"
+        app:layout_constraintTop_toTopOf="@id/clock_hours"
+        app:layout_constraintBottom_toBottomOf="@id/clock_hours"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        tools:text="59"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <!-- Move the H:M chain to be centered horizontally -->
+
+    <!-- SECONDS -->
+    <TextView
+        android:id="@+id/clock_seconds"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="48sp"
+        android:textColor="@color/neon_cyan"
+        android:includeFontPadding="false"
+        android:letterSpacing="0.15"
+        android:layout_marginTop="-8dp"
+        app:layout_constraintTop_toBottomOf="@id/clock_minutes"
+        app:layout_constraintEnd_toEndOf="@id/clock_minutes"
+        tools:text=":47"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <!-- DATE -->
+    <TextView
+        android:id="@+id/date_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.4"
+        android:textColor="@color/dim_text"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/clock_seconds"
+        app:layout_constraintStart_toStartOf="@id/clock_hours"
+        app:layout_constraintEnd_toEndOf="@id/clock_minutes"
+        tools:text="MON 16 APR 2026"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <!-- Bottom controls bar -->
+    <LinearLayout
+        android:id="@+id/controls_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        app:layout_constraintBottom_toTopOf="@id/ad_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Theme chips row -->
+        <LinearLayout
+            android:id="@+id/chip_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center" />
+
+        <!-- Action buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btn_format"
+                style="@style/NeonButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:text="@string/format_24h" />
+
+            <Button
+                android:id="@+id/btn_alarm"
+                style="@style/NeonButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/set_alarm" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- AdMob banner container -->
+    <FrameLayout
+        android:id="@+id/ad_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_ad_container"
+        android:padding="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_black">#FF000000</color>
+    <color name="bg_deep_purple">#FF0A0013</color>
+    <color name="bg_deep_purple_2">#FF1A0030</color>
+
+    <color name="neon_magenta">#FFFF00E5</color>
+    <color name="neon_cyan">#FF00E5FF</color>
+    <color name="neon_yellow_green">#FFCCFF00</color>
+    <color name="neon_white">#FFFFFFFF</color>
+    <color name="neon_green">#FF00FF66</color>
+    <color name="neon_red">#FFFF003C</color>
+    <color name="neon_orange">#FFFF8A00</color>
+    <color name="neon_purple">#FFB400FF</color>
+    <color name="neon_pink">#FFFF66CC</color>
+
+    <color name="grid_line">#33FF00E5</color>
+    <color name="ad_container_bg">#80000000</color>
+    <color name="dim_text">#80FFFFFF</color>
+</resources>

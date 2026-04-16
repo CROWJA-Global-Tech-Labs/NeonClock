@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hexagon outline with neon gradient -->
+    <path
+        android:pathData="M54,22 L80,38 L80,70 L54,86 L28,70 L28,38 Z"
+        android:strokeWidth="4"
+        android:fillColor="#00000000">
+        <aapt:attr xmlns:aapt="http://schemas.android.com/aapt" name="android:strokeColor">
+            <gradient
+                android:startColor="#FF00E5"
+                android:endColor="#00E5FF"
+                android:angle="45" />
+        </aapt:attr>
+    </path>
+    <!-- Inner triangle accent -->
+    <path
+        android:pathData="M54,38 L70,66 L38,66 Z"
+        android:strokeWidth="2"
+        android:fillColor="#00000000">
+        <aapt:attr xmlns:aapt="http://schemas.android.com/aapt" name="android:strokeColor">
+            <gradient
+                android:startColor="#FF00E5"
+                android:endColor="#00E5FF"
+                android:angle="135" />
+        </aapt:attr>
+    </path>
+</vector>

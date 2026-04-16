@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeonClock</string>
+    <string name="label_themes">themes</string>
+    <string name="label_format">format</string>
+    <string name="label_alarm">alarm</string>
+    <string name="format_24h">24H</string>
+    <string name="format_12h">12H</string>
+    <string name="set_alarm">set alarm</string>
+    <string name="alarm_off">alarm off</string>
+    <string name="snooze">snooze</string>
+    <string name="dismiss">dismiss</string>
+    <string name="toast_alarm_set">alarm set for %s</string>
+    <string name="toast_alarm_cleared">alarm cleared</string>
+    <string name="theme_magenta">magenta · cyan</string>
+    <string name="theme_matrix">matrix</string>
+    <string name="theme_warning">warning</string>
+    <string name="theme_synthwave">synthwave</string>
+    <string name="cd_theme_chip">theme chip</string>
+</resources>
